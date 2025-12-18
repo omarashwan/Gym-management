@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage users</title>
+     <link rel="stylesheet" href="style.css">
+
+    
+</head>
+<body>
+
+    <div class="mu-page">
+  <div class="mu-header">
+    <div>
+      <h1 class="mu-title">Manage Users</h1>
+      <p class="mu-subtitle">Manage system users and roles</p>
+    </div>
+    <button class="mu-add-btn">+ Add User</button>
+  </div>
+
+  <div class="mu-stats">
+    <div class="mu-card">
+      <p class="mu-card-label">Total Users</p>
+      <h2 class="mu-card-value">1</h2>
+    </div>
+    <div class="mu-card">
+      <p class="mu-card-label">Admins</p>
+      <h2 class="mu-card-value">1</h2>
+    </div>
+    <div class="mu-card">
+      <p class="mu-card-label">Trainers</p>
+      <h2 class="mu-card-value">0</h2>
+    </div>
+    <div class="mu-card">
+      <p class="mu-card-label">Receptionists</p>
+      <h2 class="mu-card-value">0</h2>
+    </div>
+  </div>
+
+  <!-- Table -->
+  <div class="mu-table-wrapper">
+    <div class="mu-table-header">
+      <h3>System Users</h3>
+      <input type="text" class="mu-search" placeholder="Search users..." />
+    </div>
+
+    <table class="mu-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Phone</th>
+          <th>Role</th>
+          <th>Join Date</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Admin User</td>
+          <td>admin@gym.com</td>
+          <td>+1 234-567-0001</td>
+          <td><span class="mu-role mu-admin">admin</span></td>
+          <td>1/1/2023</td>
+          <td><span class="mu-status">active</span></td>
+          <td><a href="#" class="mu-edit">Edit</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+    
+
+</body>
+</html>

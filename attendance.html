@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance Tracking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin">
+
+    <div class="sidebar">
+        <div class="logo">🏋️ Gym Admin</div>
+        <a href="admin.html">Dashboard</a>
+        <a href="members.html">Members</a>
+        <a href="plans.html">Membership Plans</a>
+        <a href="payments.html">Payments</a>
+        <a class="active" href="attendance.html">Attendance</a>
+        <a href="#">Manage Users</a>
+        <a href="#">View Reports</a>
+        <div class="logout">Logout</div>
+    </div>
+
+    <div class="main attendance-page">
+
+        <div class="page-header">
+            <h1>Attendance Tracking</h1>
+            <p>Monitor member attendance and check-ins</p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span>Today's Attendance</span>
+                <strong>1</strong>
+                <small>Member checked in</small>
+            </div>
+
+            <div class="stat-card">
+                <span>This Week</span>
+                <strong>23</strong>
+                <small>Total check-ins</small>
+            </div>
+
+            <div class="stat-card">
+                <span>Average Daily</span>
+                <strong>5</strong>
+                <small>Members per day</small>
+            </div>
+        </div>
+
+        <div class="chart-card">
+            <div class="chart-title">Weekly Attendance Trend</div>
+
+            <canvas id="attendanceChart" height="100"></canvas>
+
+        </div>
+
+        <div class="table-card">
+
+            <div class="table-header">
+                <h3>Attendance Records</h3>
+                <button class="export-btn">Export</button>
+            </div>
+
+            <input type="text" class="search" placeholder="Search records...">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Member Name</th>
+                        <th>Date</th>
+                        <th>Check In</th>
+                        <th>Check Out</th>
+                        <th>Duration</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Alex Carter</td>
+                        <td>2025-10-21</td>
+                        <td>06:45 AM</td>
+                        <td>08:00 AM</td>
+                        <td>1h 15m</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const ctx = document.getElementById('attendanceChart');
+
+new Chart(ctx, {
+    type: 'bar',
+    data: {
+        labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+        datasets: [{
+            label: 'Check-ins',
+            data: [18, 18, 15, 10, 17, 20, 3], 
+            backgroundColor: '#ef4444'
+        }]
+    },
+    options: {
+        responsive: true,
+        plugins: {
+            legend: { display: false }
+        },
+        scales: {
+            y: {
+                beginAtZero: true,
+                ticks: { stepSize: 5 }
+            }
+        }
+    }
+});
+</script>
+
+</body>
+</html>

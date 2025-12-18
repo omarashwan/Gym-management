@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="reports-page">
+
+  <div class="reports-header">
+    <div>
+      <h1>Reports & Analytics</h1>
+      <p>Comprehensive gym performance insights</p>
+    </div>
+    <button class="export-btn">Export Reports</button>
+  </div>
+
+  <!-- Stats -->
+  <div class="reports-stats">
+    <div class="stat-card">
+      <span>Total Revenue</span>
+      <strong>$1,505</strong>
+      <small class="positive">+12% from last month</small>
+    </div>
+
+    <div class="stat-card">
+      <span>Active Members</span>
+      <strong>4</strong>
+      <small class="positive">+8% from last month</small>
+    </div>
+
+    <div class="stat-card">
+      <span>Total Attendance</span>
+      <strong>5</strong>
+      <small class="positive">+15% from last week</small>
+    </div>
+  </div>
+
+  <!-- Charts -->
+  <div class="chart-card">
+    <h3>Monthly Revenue</h3>
+    <canvas id="revenueChart"></canvas>
+  </div>
+
+  <div class="chart-card">
+    <h3>Membership Distribution</h3>
+    <canvas id="membershipChart"></canvas>
+  </div>
+
+  <div class="chart-card weekly-trend">
+    <h3>Weekly Attendance Trend</h3>
+    <p class="chart-subtitle">Daily check-ins for the current week</p>
+    <canvas id="weeklyAttendanceTrend"></canvas>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="charts.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Membership Plans</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="admin">
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <div class="logo">🏋️ Gym Admin</div>
+      <a href="admin.html">Dashboard</a>
+      <a href="members.html">Members</a>
+      <a class="active" href="membership-plans.html">Membership Plans</a>
+      <a href="payments.html">Payments</a>
+      <a href="manageusers.html">Manage Users</a>
+      <a href="attendance.html">Attendance</a>
+      <a href="reportspage.html"> View Reports</a>
+      <div class="logout">Logout</div>
+    </div>
+
+    <div class="main plans-page">
+      <div class="page-header">
+        <div>
+          <h1>Membership Plans</h1>
+          <p class="subtitle">Create and manage membership plans</p>
+        </div>
+        <button class="create-btn">+ Create Plan</button>
+      </div>
+
+      <div class="plans-grid">
+        <div class="plan-card">
+          <h3>Basic Monthly</h3>
+          <p class="duration">1 Month</p>
+          <div class="price">$49 <span>/ Month</span></div>
+          <ul>
+            <li>✓ Gym Access</li>
+            <li>✓ Locker Facility</li>
+            <li>✓ Basic Equipment</li>
+          </ul>
+          <div class="actions">
+            <button>Edit</button>
+            <button class="danger">Delete</button>
+          </div>
+        </div>
+
+        <div class="plan-card popular">
+          <span class="badge">Popular</span>
+          <h3>Premium Monthly</h3>
+          <p class="duration">1 Month</p>
+          <div class="price">$79 <span>/ Month</span></div>
+          <ul>
+            <li>✓ Gym Access</li>
+            <li>✓ Locker Facility</li>
+            <li>✓ All Equipment</li>
+            <li>✓ Personal Trainer (2 sessions)</li>
+            <li>✓ Diet Plan</li>
+          </ul>
+          <div class="actions">
+            <button>Edit</button>
+            <button class="danger">Delete</button>
+          </div>
+        </div>
+
+        <div class="plan-card">
+          <h3>Basic Yearly</h3>
+          <p class="duration">12 Months</p>
+          <div class="price">$499 <span>/ 12 Months</span></div>
+          <ul>
+            <li>✓ Gym Access</li>
+            <li>✓ Locker Facility</li>
+            <li>✓ Basic Equipment</li>
+            <li>✓ 2 Months Free</li>
+          </ul>
+          <div class="actions">
+            <button>Edit</button>
+            <button class="danger">Delete</button>
+          </div>
+        </div>
+
+        <div class="plan-card">
+          <h3>Premium Yearly</h3>
+          <p class="duration">12 Months</p>
+          <div class="price">$799 <span>/ 12 Months</span></div>
+          <ul>
+            <li>✓ Gym Access</li>
+            <li>✓ Locker Facility</li>
+            <li>✓ All Equipment</li>
+            <li>✓ Personal Trainer (Unlimited)</li>
+            <li>✓ Diet Plan</li>
+            <li>✓ Nutrition Counseling</li>
+            <li>✓ 3 Months Free</li>
+          </ul>
+          <div class="actions">
+            <button>Edit</button>
+            <button class="danger">Delete</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          Basic Monthly<br /><strong>1</strong><span>Active subscriptions</span>
+        </div>
+        <div class="stat">
+          Premium Monthly<br /><strong>2</strong
+          ><span>Active subscriptions</span>
+        </div>
+        <div class="stat">
+          Basic Yearly<br /><strong>1</strong><span>Active subscriptions</span>
+        </div>
+        <div class="stat">
+          Premium Yearly<br /><strong>1</strong
+          ><span>Active subscriptions</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

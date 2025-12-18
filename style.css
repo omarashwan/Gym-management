@@ -1,0 +1,1182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+
+body.landing {
+    height: 100vh;
+    background: url("WhatsApp Image 2025-12-15 at 10.57.01 PM.jpeg") center/cover no-repeat;
+}
+
+/* Dark overlay */
+body.landing .overlay {
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Header */
+body.landing .header {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+body.landing .logo {
+    width: 50px;
+    height: 50px;
+    background: #e63946;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+body.landing .header h1 {
+    font-size: 26px;
+}
+
+body.landing .header p {
+    opacity: 0.9;
+}
+
+/* Card */
+body.landing .card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 420px;
+    max-width: 90%;
+}
+
+/* Grid buttons */
+body.landing .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+body.landing .btn {
+    text-decoration: none;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+body.landing .btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* Colors */
+body.landing .admin { background: #e63946; }
+body.landing .receptionist { background: #1d4ed8; }
+body.landing .trainer { background: #16a34a; }
+body.landing .member { background: #333; }
+
+body.landing .guest {
+    background: #f3f4f6;
+    color: #000;
+    display: block;
+    text-align: center;
+    padding: 14px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+/* Footer */
+body.landing .footer {
+    color: #ccc;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* ================================
+   ADMIN DASHBOARD STYLES
+================================= */
+body.admin {
+    display: flex;
+    background: #f4f6f8;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+body.admin .sidebar {
+    width: 230px;
+    background: #111827;
+    color: #fff;
+    height: 100vh;
+    padding: 20px;
+    position: relative;
+}
+
+body.admin .sidebar .logo {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ef4444;
+    margin-bottom: 30px;
+}
+
+body.admin .sidebar a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+body.admin .sidebar a.active,
+body.admin .sidebar a:hover {
+    background: #ef4444;
+    color: #fff;
+}
+
+body.admin .logout {
+    position: absolute;
+    bottom: 20px;
+    color: #9ca3af;
+    cursor: pointer;
+}
+
+/* Main content */
+body.admin .main {
+    flex: 1;
+    padding: 30px;
+}
+
+body.admin h1 {
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+body.admin .subtitle {
+    color: #6b7280;
+    margin-bottom: 30px;
+}
+
+/* Cards */
+body.admin .cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+body.admin .card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+body.admin .card h3 {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 10px;
+}
+
+body.admin .number {
+    font-size: 26px;
+    font-weight: bold;
+    color: #111827;
+}
+
+/* Sections */
+body.admin .section {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+body.admin .section h2 {
+    margin-bottom: 15px;
+}
+
+body.admin .placeholder {
+    height: 200px;
+    background: repeating-linear-gradient(
+        45deg,
+        #f3f4f6,
+        #f3f4f6 10px,
+        #e5e7eb 10px,
+        #e5e7eb 20px
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b7280;
+    border-radius: 8px;
+}
+
+
+
+
+.members-page .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.members-page .add-btn {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.members-page .search {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  margin-bottom: 20px;
+}
+
+/* Table */
+.members-page table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.members-page th,
+.members-page td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.members-page th {
+  background: #f9fafb;
+  color: #374151;
+  font-weight: 600;
+}
+
+.members-page tr:last-child td {
+  border-bottom: none;
+}
+
+/* Status */
+.members-page .status {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.members-page .status.active {
+  background: #22c55e;
+  color: #fff;
+}
+
+.members-page .status.expired {
+  background: #ef4444;
+  color: #fff;
+}
+
+/* Actions */
+.members-page .actions {
+  display: flex;
+  gap: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+
+
+
+body.admin .plans-page .plans-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 28px;
+}
+
+
+body.admin .plans-page .plan-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 22px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+    position: relative;
+    border: 1px solid #e5e7eb;
+}
+
+body.admin .plans-page .plan-card h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+body.admin .plans-page .plan-card .duration {
+    font-size: 13px;
+    color: #6b7280;
+    margin: 6px 0 12px;
+}
+
+body.admin .plans-page .plan-card .price {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+body.admin .plans-page .plan-card .price span {
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+/* FEATURES */
+body.admin .plans-page .plan-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 18px;
+}
+
+body.admin .plans-page .plan-card ul li {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #374151;
+}
+
+/* ACTION BUTTONS */
+body.admin .plans-page .plan-card .actions {
+    display: flex;
+    gap: 10px;
+}
+
+body.admin .plans-page .plan-card button {
+    flex: 1;
+    padding: 8px 0;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    border: 1px solid #e5e7eb;
+    background: #f9fafb;
+}
+
+body.admin .plans-page .plan-card button:hover {
+    background: #f3f4f6;
+}
+
+body.admin .plans-page .plan-card button.danger {
+    color: #ef4444;
+    border-color: #fecaca;
+}
+
+body.admin .plans-page .plan-card button.danger:hover {
+    background: #fee2e2;
+}
+
+/* ============================= */
+/* POPULAR PLAN */
+/* ============================= */
+body.admin .plans-page .plan-card.popular {
+    border: 2px solid #ef4444;
+}
+
+body.admin .plans-page .plan-card.popular .badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: #ef4444;
+    color: #ffffff;
+    font-size: 11px;
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+
+body.admin .plans-page .stats {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    border: 1px solid #e5e7eb;
+}
+
+body.admin .plans-page .stat {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+body.admin .plans-page .stat strong {
+    display: block;
+    font-size: 24px;
+    color: #111827;
+    margin: 6px 0 2px;
+}
+
+body.admin .plans-page .stat span {
+    font-size: 12px;
+
+}
+
+
+
+
+
+
+
+/* Page header */
+body.admin .main.payments-page .page-header {
+    margin-bottom: 22px;
+}
+
+body.admin .main.payments-page .page-header h1 {
+    font-size: 26px;
+    margin-bottom: 4px;
+}
+
+body.admin .main.payments-page .page-header p {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+
+body.admin .main.payments-page .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+body.admin .main.payments-page .stat-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 18px;
+    border: 1px solid #e5e7eb;
+}
+
+body.admin .main.payments-page .stat-card span {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+body.admin .main.payments-page .stat-card strong {
+    display: block;
+    font-size: 26px;
+    font-weight: 700;
+    margin: 6px 0;
+    color: #111827;
+}
+
+body.admin .main.payments-page .stat-card small {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ================================
+   PAYMENT HISTORY CARD
+================================ */
+body.admin .main.payments-page .table-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+}
+
+/* Header */
+body.admin .main.payments-page .table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+body.admin .main.payments-page .table-header h3 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Export button */
+body.admin .main.payments-page .export-btn {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+body.admin .main.payments-page .export-btn:hover {
+    background: #f3f4f6;
+}
+
+/* Search */
+body.admin .main.payments-page .search {
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+/* ================================
+   TABLE
+================================ */
+body.admin .main.payments-page table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+body.admin .main.payments-page th {
+    text-align: left;
+    padding: 10px;
+    color: #6b7280;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+body.admin .main.payments-page td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #111827;
+}
+
+body.admin .main.payments-page tr:last-child td {
+    border-bottom: none;
+}
+
+/* ================================
+   BADGES
+================================ */
+body.admin .main.payments-page .method {
+    padding: 4px 8px;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+    font-size: 12px;
+    background: #f9fafb;
+}
+
+body.admin .main.payments-page .status {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+body.admin .main.payments-page .status.completed {
+    background: #16a34a;
+    color: #ffffff;
+}
+
+body.admin .main.payments-page .status.pending {
+    background: #f59e0b;
+    color: #ffffff;
+}
+
+/* ================================
+   ACTION ICON
+================================ */
+body.admin .main.payments-page .action {
+    font-size: 16px;
+    cursor: pointer;
+    color: #374151;
+}
+
+
+
+
+/* ================================
+   ATTENDANCE TRACKING PAGE
+   (STRICTLY SCOPED)
+================================ */
+
+/* Page Header */
+body.admin .main.attendance-page .page-header {
+    margin-bottom: 22px;
+}
+
+body.admin .main.attendance-page .page-header h1 {
+    font-size: 26px;
+    margin-bottom: 4px;
+}
+
+body.admin .main.attendance-page .page-header p {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+/* ================================
+   STATS CARDS
+================================ */
+body.admin .main.attendance-page .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+body.admin .main.attendance-page .stat-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 18px;
+    border: 1px solid #e5e7eb;
+}
+
+body.admin .main.attendance-page .stat-card span {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+body.admin .main.attendance-page .stat-card strong {
+    display: block;
+    font-size: 26px;
+    font-weight: 700;
+    margin: 6px 0;
+    color: #111827;
+}
+
+body.admin .main.attendance-page .stat-card small {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ================================
+   CHART CARD
+================================ */
+body.admin .main.attendance-page .chart-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    margin-bottom: 22px;
+}
+
+body.admin .main.attendance-page .chart-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 14px;
+    color: #374151;
+}
+
+/* Fake chart placeholder (matches Figma look) */
+body.admin .main.attendance-page .chart-placeholder {
+    height: 260px;
+    background:
+        linear-gradient(to right, #e5e7eb 1px, transparent 1px),
+        linear-gradient(to top, #e5e7eb 1px, transparent 1px);
+    background-size: 40px 40px;
+    position: relative;
+    border-radius: 6px;
+}
+
+/* Bars */
+body.admin .main.attendance-page .bars {
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+    right: 20px;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+body.admin .main.attendance-page .bar {
+    flex: 1;
+    background: #dc2626;
+    border-radius: 4px 4px 0 0;
+}
+
+/* ================================
+   ATTENDANCE RECORDS
+================================ */
+body.admin .main.attendance-page .table-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+}
+
+/* Header */
+body.admin .main.attendance-page .table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+body.admin .main.attendance-page .table-header h3 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Export */
+body.admin .main.attendance-page .export-btn {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Search */
+body.admin .main.attendance-page .search {
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+/* Table */
+body.admin .main.attendance-page table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+body.admin .main.attendance-page th {
+    text-align: left;
+    padding: 10px;
+    color: #6b7280;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+body.admin .main.attendance-page td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+body.admin .main.attendance-page tr:last-child td {
+    border-bottom: none;
+}
+
+
+
+/* ===============================
+   MANAGE USERS PAGE (ISOLATED)
+================================ */
+.mu-page {
+  padding: 30px;
+  background: #f4f6f8;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Header */
+.mu-page .mu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.mu-page .mu-title {
+  font-size: 26px;
+  margin-bottom: 4px;
+}
+
+.mu-page .mu-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.mu-page .mu-add-btn {
+  background: #dc2626;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Stats */
+.mu-page .mu-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.mu-page .mu-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.mu-page .mu-card-label {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.mu-page .mu-card-value {
+  font-size: 26px;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+/* Table */
+.mu-page .mu-table-wrapper {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.mu-page .mu-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.mu-page .mu-search {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+/* Table */
+.mu-page .mu-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.mu-page .mu-table th {
+  text-align: left;
+  padding: 12px;
+  background: #f9fafb;
+  color: #374151;
+}
+
+.mu-page .mu-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Role badge */
+.mu-page .mu-role {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.mu-page .mu-admin {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* Status */
+.mu-page .mu-status {
+  background: #22c55e;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Action */
+.mu-page .mu-edit {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+
+
+
+/* ==========================
+   REPORTS PAGE (ISOLATED)
+========================== */
+.reports-page {
+  padding: 30px;
+  background: #f4f6f8;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Header */
+.reports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.reports-header h1 {
+  font-size: 26px;
+}
+
+.reports-header p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.export-btn {
+  background: #dc2626;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Stats */
+.reports-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.stat-card span {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 26px;
+  margin: 6px 0;
+}
+
+.stat-card small {
+  font-size: 12px;
+}
+
+.positive {
+  color: #16a34a;
+}
+
+/* Charts */
+.charts-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.chart-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.chart-card.full {
+  grid-column: span 2;
+}
+
+.chart-card h3 {
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+
+
+.reports-page .chart-subtitle {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.reports-page .chart-subtitle {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+
+.reports-page .chart-card {
+  height: 280px; /* normal Figma-like height */
+}
+
+.reports-page .weekly-trend canvas {
+  height: 140px !important;
+  max-height: 140px !important;
+}
+
+
+/* ==============================
+   RECEPTIONIST DASHBOARD (ISOLATED)
+============================== */
+
+.rx-root {
+  background: #f4f6f8;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.rx-layout {
+  display: flex;
+  min-height: 100vh;
+}
+.rx-root .rx-main {
+  margin-left: 230px;
+  padding: 30px;
+}
+
+
+/* ============================= */
+/* RECEPTIONIST SIDEBAR ONLY */
+/* ============================= */
+
+.rx-root .sidebar {
+  width: 230px;
+  background: #111827;
+  color: #fff;
+  padding: 20px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  box-sizing: border-box;
+}
+
+/* Logo */
+.rx-root .sidebar .logo {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+/* Links */
+.rx-root .sidebar a {
+  display: block;
+  padding: 12px;
+  margin-bottom: 6px;
+  color: #cbd5e1;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.rx-root .sidebar a:hover,
+.rx-root .sidebar a.active {
+  background: #dc2626;
+  color: #fff;
+}
+
+/* Logout */
+.rx-root .sidebar .logout {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  color: #9ca3af;
+  cursor: pointer;
+  text-align: center;
+}
+
+
+/* Main */
+.rx-main {
+  flex: 1;
+  padding: 30px;
+}
+
+.rx-sub {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* Stats */
+.rx-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.rx-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.rx-card span {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.rx-card strong {
+  font-size: 26px;
+}
+
+/* Grid */
+.rx-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Panels */
+.rx-panel {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.rx-panel h3 {
+  margin-bottom: 4px;
+}
+
+/* Rows */
+.rx-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.rx-row:last-child {
+  border-bottom: none;
+}
+
+.rx-row small {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.rx-money {
+  font-weight: 700;
+}

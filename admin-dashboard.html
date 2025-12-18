@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin">
+
+  <div class="sidebar">
+    <div class="logo">🏋️ Gym Admin</div>
+
+    <a class="active" href="#" onclick="loadDashboard()">Dashboard</a>
+    <a href="members.html" onclick="loadPage('members.html')">Members</a>
+    <a href="membership-plans.html" onclick="loadPage('membership-plans.html')">Membership Plans</a>
+    <a href="payments.html" onclick="loadPage('payments.html')">Payments</a>
+    <a href="manageusers.html" onclick="loadPage('manageusers.html')">Manage Users</a>
+    <a href="attendance.html" onclick="loadPage('attendance.html')">Attendance</a>
+    <a href="reportspage.html" onclick="loadPage('reportspage.html')">Reports</a>
+
+    <div class="logout">Logout</div>
+  </div>
+
+  
+  <main class="main" id="content">
+
+    <div id="dashboard">
+      <h1>Admin Dashboard</h1>
+      <p class="subtitle">Welcome back! Here's your gym overview.</p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Total Members</h3>
+          <p class="number">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Total Revenue</h3>
+          <p class="number">$0</p>
+        </div>
+
+        <div class="card">
+          <h3>Today's Attendance</h3>
+          <p class="number">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Upcoming Renewals</h3>
+          <p class="number">0</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Monthly Revenue</h2>
+        <div class="placeholder">Chart will appear here</div>
+      </div>
+
+      <div class="section">
+        <h2>Weekly Attendance</h2>
+        <div class="placeholder">Chart will appear here</div>
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    function loadPage(page) {
+      fetch(page)
+        .then(r => r.text())
+        .then(html => {
+          document.getElementById("content").innerHTML = html;
+        });
+    }
+
+    function loadDashboard() {
+      document.getElementById("content").innerHTML =
+        document.getElementById("dashboard").outerHTML;
+    }
+  </script>
+
+</body>
+</html>

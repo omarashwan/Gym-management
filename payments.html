@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payments Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin">
+
+<div class="sidebar">
+    <div class="logo">🏋️ Gym Admin</div>
+    <a href="#">Dashboard</a>
+    <a href="members.html">Members</a>
+    <a href="membership-plans.html">Membership Plans</a>
+    <a class="active" href="#">Payments</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="manageusers.html">Manage Users</a>
+    <a href="reportspage.html">View Reports</a>
+    <div class="logout">Logout</div>
+</div>
+
+<div class="main payments-page">
+
+    <div class="page-header">
+        <h1>Payments Management</h1>
+        <p>Track payments and generate receipts</p>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <span>Total Revenue</span>
+            <strong>$1,284</strong>
+            <small>All time</small>
+        </div>
+
+        <div class="stat-card">
+            <span>Completed</span>
+            <strong>7</strong>
+            <small>Successful payments</small>
+        </div>
+
+        <div class="stat-card">
+            <span>Pending</span>
+            <strong>1</strong>
+            <small>Awaiting payment</small>
+        </div>
+    </div>
+
+    <div class="table-card">
+        <div class="table-header">
+            <h3>Payment History</h3>
+            <button class="export-btn">Export</button>
+        </div>
+
+        <input type="text" class="search" placeholder="Search payments...">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Member</th>
+                    <th>Plan</th>
+                    <th>Amount</th>
+                    <th>Date</th>
+                    <th>Method</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Alex Carter</td>
+                    <td>Premium Monthly</td>
+                    <td>$86</td>
+                    <td>11/18/2025</td>
+                    <td><span class="method">Card</span></td>
+                    <td><span class="status completed">Completed</span></td>
+                    <td class="action">⬇</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>
